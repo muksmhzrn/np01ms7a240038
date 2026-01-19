@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*/**/*.db
+*/**/*.json
+*/***.csv
+
+# Docker / OCI artifacts (if generated)
+blobs/
+oci-layout
+*.user_data
+*.Dockerfile
+*.docker-compose.yml
+*.dockerignore
